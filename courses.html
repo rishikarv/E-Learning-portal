@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexLearn | All Courses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-shape bg-shape-1" style="top: 20%;"></div>
+    <div class="bg-shape bg-shape-2" style="bottom: 10%;"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Nex<span>Learn</span>.</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="courses.html" style="color: var(--text-main);">Courses</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-secondary auth-btn" data-auth="login">Log in</button>
+                <button class="btn btn-primary auth-btn" data-auth="signup">Sign up</button>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="margin-top: 100px; text-align: center; padding: 4rem 2rem;">
+        <h1 style="font-size: 3.5rem; margin-bottom: 1rem;">Explore <span class="gradient-text">All Courses</span></h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Master in-demand skills from industry experts. Choose from our complete catalog of premium programs.</p>
+    </header>
+
+    <!-- All Courses Grid -->
+    <section class="courses" style="padding-top: 2rem;">
+        <div class="course-grid" id="fullCourseGrid">
+            <!-- Course 1 -->
+            <div class="course-card reveal fade-up">
+                <div class="course-img" style="background-image: url('assets/course_1.png'); background-size: cover; background-position: center;">
+                    <div class="category">Frontend</div>
+                </div>
+                <div class="course-info">
+                    <div class="rating">⭐ 4.9 (1.2k)</div>
+                    <h3>Advanced UI/UX with Modern CSS</h3>
+                    <p>Master glassmorphism, fluid typography, and jaw-dropping animations.</p>
+                    <div class="course-meta">
+                        <span>⏱️ 12 Hours</span><span>📊 Advanced</span>
+                    </div>
+                </div>
+                <div class="course-footer">
+                    <span class="price">$49.99</span>
+                    <button class="btn btn-primary btn-sm auth-btn" data-auth="login">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card reveal fade-up">
+                <div class="course-img" style="background-image: url('assets/course_2.png'); background-size: cover; background-position: center;">
+                    <div class="category">Backend</div>
+                </div>
+                <div class="course-info">
+                    <div class="rating">⭐ 4.8 (950)</div>
+                    <h3>Scalable Systems & Node.js</h3>
+                    <p>Build enterprise-grade architectures with Express, MongoDB, and Redis.</p>
+                    <div class="course-meta">
+                        <span>⏱️ 24 Hours</span><span>📊 Intermediate</span>
+                    </div>
+                </div>
+                <div class="course-footer">
+                    <span class="price">$59.99</span>
+                    <button class="btn btn-primary btn-sm auth-btn" data-auth="login">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card reveal fade-up">
+                <div class="course-img" style="background-image: url('assets/course_3.png'); background-size: cover; background-position: center;">
+                    <div class="category">Fullstack</div>
+                </div>
+                <div class="course-info">
+                    <div class="rating">⭐ 5.0 (2.4k)</div>
+                    <h3>Complete Next.js Masterclass</h3>
+                    <p>From zero to production. Master server actions, App Router, and auth.</p>
+                    <div class="course-meta">
+                        <span>⏱️ 36 Hours</span><span>📊 All Levels</span>
+                    </div>
+                </div>
+                <div class="course-footer">
+                    <span class="price">$89.99</span>
+                    <button class="btn btn-primary btn-sm auth-btn" data-auth="login">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 4 -->
+            <div class="course-card reveal fade-up">
+                <div class="course-img" style="background-image: url('assets/course_4.png'); background-size: cover; background-position: center;">
+                    <div class="category">Data Science</div>
+                </div>
+                <div class="course-info">
+                    <div class="rating">⭐ 4.8 (1.1k)</div>
+                    <h3>Python for Data Professionals</h3>
+                    <p>Learn pandas, numpy, and visualization libraries to turn data into insights.</p>
+                    <div class="course-meta">
+                        <span>⏱️ 20 Hours</span><span>📊 Beginner</span>
+                    </div>
+                </div>
+                <div class="course-footer">
+                    <span class="price">$39.99</span>
+                    <button class="btn btn-primary btn-sm auth-btn" data-auth="login">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 5 -->
+            <div class="course-card reveal fade-up">
+                <div class="course-img" style="background-image: url('assets/course_5.png'); background-size: cover; background-position: center;">
+                    <div class="category">AI / ML</div>
+                </div>
+                <div class="course-info">
+                    <div class="rating">⭐ 4.9 (800)</div>
+                    <h3>Applied Machine Learning</h3>
+                    <p>Build neural networks and understand the core algorithms powering modern AI.</p>
+                    <div class="course-meta">
+                        <span>⏱️ 40 Hours</span><span>📊 Advanced</span>
+                    </div>
+                </div>
+                <div class="course-footer">
+                    <span class="price">$99.99</span>
+                    <button class="btn btn-primary btn-sm auth-btn" data-auth="login">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 6 -->
+            <div class="course-card reveal fade-up">
+                <div class="course-img" style="background-image: url('assets/course_6.png'); background-size: cover; background-position: center;">
+                    <div class="category">Mobile Dev</div>
+                </div>
+                <div class="course-info">
+                    <div class="rating">⭐ 4.7 (650)</div>
+                    <h3>Cross-Platform Mobile Apps</h3>
+                    <p>Deploy to iOS and Android simultaneously using React Native and Expo.</p>
+                    <div class="course-meta">
+                        <span>⏱️ 28 Hours</span><span>📊 Intermediate</span>
+                    </div>
+                </div>
+                <div class="course-footer">
+                    <span class="price">$69.99</span>
+                    <button class="btn btn-primary btn-sm auth-btn" data-auth="login">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 7 -->
+            <div class="course-card reveal fade-up">
+                <div class="course-img" style="background-image: url('assets/course_7.png'); background-size: cover; background-position: center;">
+                    <div class="category">Cloud Computing</div>
+                </div>
+                <div class="course-info">
+                    <div class="rating">⭐ 4.9 (1.5k)</div>
+                    <h3>AWS Solutions Architect</h3>
+                    <p>Master cloud infrastructure, auto-scaling, load balancing, and security.</p>
+                    <div class="course-meta">
+                        <span>⏱️ 45 Hours</span><span>📊 Advanced</span>
+                    </div>
+                </div>
+                <div class="course-footer">
+                    <span class="price">$120.00</span>
+                    <button class="btn btn-primary btn-sm auth-btn" data-auth="login">Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 8 -->
+            <div class="course-card reveal fade-up">
+                <div class="course-img" style="background-image: url('assets/course_8.png'); background-size: cover; background-position: center;">
+                    <div class="category">Design</div>
+                </div>
+                <div class="course-info">
+                    <div class="rating">⭐ 4.9 (2.1k)</div>
+                    <h3>Figma to Production</h3>
+                    <p>The ultimate UI/UX design workflow. Prototyping, systems, and handoff.</p>
+                    <div class="course-meta">
+                        <span>⏱️ 18 Hours</span><span>📊 All Levels</span>
+                    </div>
+                </div>
+                <div class="course-footer">
+                    <span class="price">$55.00</span>
+                    <button class="btn btn-primary btn-sm auth-btn" data-auth="login">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top: 4rem;">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Nex<span>Learn</span>.</a>
+                <p>Empowering the next generation of digital creators and builders.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NexLearn Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Auth Modal Overlay -->
+    <div class="modal-overlay" id="authModal">
+        <div class="modal-content glass-card">
+            <button class="close-modal">&times;</button>
+            <div class="modal-header">
+                <h3 id="modalTitle">Welcome Back</h3>
+                <p id="modalSubtitle">Sign in to continue your learning journey.</p>
+            </div>
+            
+            <div class="auth-success-msg hidden">
+                <div class="success-icon">✓</div>
+                <h4 id="successTitle">Success!</h4>
+                <p>Redirecting you to your dashboard...</p>
+            </div>
+
+            <form id="authForm">
+                <div class="input-group signup-only hidden">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe">
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="you@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large w-100" id="submitBtn">Log In</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Mini Chatbot -->
+    <div class="chatbot-container">
+        <button class="chat-toggle" aria-label="Toggle Chat">💬</button>
+        <div class="chat-window hidden">
+            <div class="chat-header">
+                <h4>NexBot</h4>
+                <button class="close-chat">&times;</button>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="chat-msg bot-msg">
+                    <div class="msg-content">Hello! Need help finding the right course?</div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInputArea" placeholder="Type a message...">
+                <button id="sendChat">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
